@@ -18,7 +18,7 @@ cpp-coding-2026/
 ├── 5-loop/                 # 第 5 讲：循环综合与二维数组（README + pdf/）
 ├── 6-function/             # 第 6 讲：函数
 ├── 7-rational/             # 第 7 讲：用户定义类型 Rational
-├── 8-pointer/              # 第 8 讲：指针（README + PDF/）
+├── 8-pointer/              # 第 8 讲：指针（README + pdf/）
 ├── 9-string/               # 第 9 讲：字符串与资源管理（README + pdf/）
 ├── 10-vector/              # 第 10 讲：容器 MiniVector（按章分 ch02…ch08）
 ├── .gitignore
@@ -34,17 +34,17 @@ cpp-coding-2026/
 |------|------|------|----------|-------------|
 | 0 | `0-intro/` | 第一个程序、`std::cout`、`std::format` | 2 | — |
 | 1 | `1-types-io/` | 变量与类型、格式化输出、`std::cin`、未定义行为 | 8 | — |
-| 2 | `2-if/` | `if`／`else`、`if` 初始化器、`switch`／`case`、逻辑表达式 | 15 | ✓ 待同步 |
+| 2 | `2-if/` | `if`／`else`、`if` 初始化器、`switch`／`case`、逻辑表达式 | 15 | ✓ |
 | 3 | `3-while/` | `while`／`do-while`、循环三要素、容器入门 | 10 | ✓ |
 | 4 | `4-for/` | `for` 语句、数组遍历、双重循环、素数、选择排序 | 11 | ✓ |
 | 5 | `5-loop/` | 循环综合应用、`std::vector`、二维数组、排序与五子棋 | 11 | ✓ |
 | 6 | `6-function/` | 函数声明与定义、参数传递、默认实参、重载 | 7 | — |
 | 7 | `7-rational/` | 用户定义类型 `Rational`：封装、构造函数、成员初始化、运算符重载 | 11 | — |
-| 8 | `8-pointer/` | 指针与地址、数组名退化、指针算术、`new[]`／`delete[]` | 8 | ✓ 待同步 |
-| 9 | `9-string/` | 值语义、`TinyString` 演进、复制与移动、返回值优化 | 13 | ✓ 待同步 |
+| 8 | `8-pointer/` | 指针与地址、数组名退化、指针算术、`new[]`／`delete[]` | 8 | ✓ |
+| 9 | `9-string/` | 值语义、`TinyString` 演进、复制与移动、返回值优化 | 13 | ✓ |
 | 10 | `10-vector/` | 教学版 `MiniVector`：容量与扩容、`push_back` 重载、`emplace_back`、迭代器、类模板 | 35 | — |
 
-> `2-if/`、`8-pointer/`、`9-string/` 的 README 所列文件名与目录中现有源文件不完全一致（讲义改版后代码先行更新），其源文件顺序表待随讲义同步；其余讲次的 README 与现有文件一致。
+> 讲义中的部分示例尚未收录到本仓库：`5-loop/` 4 个、`8-pointer/` 3 个、`9-string/` 18 个，清单见各讲 README 的「讲义中尚未收录的示例」。
 
 ## 环境要求
 
@@ -95,7 +95,7 @@ pandoc input.md -o output.pdf \
 pdfunite <逐个 PDF> <讲次>.pdf
 ```
 
-已导出 PDF 的讲次：`2-if`、`3-while`、`4-for`、`5-loop`、`8-pointer`、`9-string`。`8-pointer/` 的目录名沿用大写 `PDF/`，其余各讲为 `pdf/`。
+已导出 PDF 的讲次：`2-if`、`3-while`、`4-for`、`5-loop`、`8-pointer`、`9-string`，全部存放在各讲的 `pdf/` 子目录。其中 `2-if/`、`9-string/` 的 PDF 仍按早期文件集导出（其中含 `declare-outside.pdf`、`print-text-*.pdf` 等已更名的示例），待按各讲 README 的最新顺序重新导出。
 
 ## 版本控制约定
 

@@ -16,7 +16,7 @@
 | 8 | `primes-break.cpp` | 试除法改进：发现因子即 `break` 退出内层循环 | [primes-break](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcnLK23lv5lECMQsdjN382qFh) |
 | 9 | `primes-sqrt.cpp` | 试除范围缩小到 `sqrt(i)`（`j * j <= i`），存在有符号整数溢出 UB | [primes-sqrt](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcnDHbcx19pxGRtoPchZdJ1Ib) |
 | 10 | `primes.cpp` | 最终版：用 `j <= i / j` 避免溢出，输出 `2..n` 之间所有素数 | [primes](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcnoVwssvqPOCdcnPYlAETroh) |
-| 11 | `selection-sort.cpp` | 选择排序：每轮在未排序段选最小值下标并交换，双重 `for` 嵌套 | [selection-sort](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcn3UYDfU1LoLuQWqYVjpmyBe) |
+| 11 | `selection-sort.cpp` | 选择排序：每轮在未排序段选最小值下标并交换，双重 `for` 嵌套 | [selection-sort](https://njusecourse.feishu.cn/wiki/DTdywp9J9iFdlGkALZGc8oHOn8g#doxcnBCxI3cMQGI5Mrhhhr2x96d) |
 
 ## PDF 导出
 

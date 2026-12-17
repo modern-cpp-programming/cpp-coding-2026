@@ -1,4 +1,4 @@
-# 5-loops
+# 5-loop
 
 第 5 讲：循环结构的综合应用与二维数组；用 `std::vector` 求解约瑟夫环、合并有序数组、插入 / 冒泡排序，用嵌套 `std::array` 表示二维数组实现生命游戏、矩阵鞍点与五子棋。
 
@@ -17,6 +17,15 @@
 | 9 | `bubble-sort-optimized.cpp` | 冒泡排序优化：`has_swap` 标记，某轮无交换即提前 `break` | [bubble-sort-optimized](https://njusecourse.feishu.cn/wiki/EbV2wu0VLidff8kwPw9cWLk7n5b#doxcnAaLk8vqMfhXoRsKLkv32tg) |
 | 10 | `matrix-saddle.cpp` | 矩阵鞍点：分别标记行最大与列最小，同时满足者用方括号输出 | [matrix-saddle](https://njusecourse.feishu.cn/wiki/EbV2wu0VLidff8kwPw9cWLk7n5b#doxcn4YeKCaFxX9lLA0KUFKuOAh) |
 | 11 | `gobang.cpp` | 五子棋：`do-while` 主循环，打印棋盘、四方向五连判胜、交互落子 | [gobang](https://njusecourse.feishu.cn/wiki/EbV2wu0VLidff8kwPw9cWLk7n5b#doxcn8maSlXgyorxB2FLrUv1elb) |
+
+## 讲义中尚未收录的示例
+
+| 位置 | 文件名 | 内容 |
+|------|--------|------|
+| 排序算法的稳定性 | `insertion-sort-stable.cpp` | 插入排序稳定性的验证写法 |
+| 插入排序与二分查找 | `binary-search-rightmost.cpp` | 二分查找定位最右端插入位置 |
+| 矩阵鞍点 · 代码讲解 | `matrix-saddle-row.cpp` | 按行扫描的鞍点判定 |
+| 五子棋 · 代码讲解 | `gobang-skeleton.cpp` | 五子棋骨架，逐步补全前的中间形态 |
 
 ## PDF 导出
 
