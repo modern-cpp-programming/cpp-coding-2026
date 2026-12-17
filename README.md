@@ -57,7 +57,7 @@ cpp-coding-2026/
 单文件示例直接编译：
 
 ```bash
-g++ -std=c++20 -Wall -Wextra -Wpedantic hello.cpp -o hello
+g++ -std=c++20 -Wall -Wextra -Wpedantic 0-intro/hello.cpp -o hello
 ./hello
 ```
 
