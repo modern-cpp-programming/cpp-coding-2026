@@ -1,0 +1,77 @@
+#include <cstddef>
+#include <cstring>
+#include <iostream>
+#include <utility>
+
+void trace(const char* call, const char* arg, const char* value) {
+  std::cout << "Call " << call << " (" << arg << " = \"" << value << "\")\n";
+}
+
+class String {
+public:
+  explicit String(const char* text)
+    : size_{std::strlen(text)},
+      data_{new char[size_ + 1]} {
+    std::memcpy(data_, text, size_ + 1);
+    trace("Constructor", "text", text);
+  }
+
+  String(const String& other)
+    : size_{other.size_},
+      data_{new char[other.size_ + 1]} {
+    std::memcpy(data_, other.data_, other.size_ + 1);
+    trace("Copy Constructor", "other", other.data_);
+  }
+
+  String& operator=(const String& other) {
+    if (this == &other) {
+      return *this;
+    }
+
+    char* replacement = new char[other.size_ + 1];
+    std::memcpy(replacement, other.data_, other.size_ + 1);
+
+    delete[] data_;
+    data_ = replacement;
+    size_ = other.size_;
+    trace("Copy Assignment", "other", other.data_);
+    return *this;
+  }
+
+  ~String() {
+    trace("Destructor", "data", data_ ? data_ : "(empty)");
+    delete[] data_;
+  }
+
+  const char* c_str() const noexcept {
+    return data_;
+  }
+
+  std::size_t size() const noexcept {
+    return size_;
+  }
+
+private:
+  std::size_t size_{};
+  char* data_{};
+};
+
+void swap_step_by_step(String& left, String& right) {
+  String tmp = left;
+  left = right;
+  right = tmp;
+}
+
+int main() {
+  String first_1{"first"};
+  String second_1{"second"};
+
+  swap_step_by_step(first_1, second_1);
+  std::cout << "first_1: " << first_1.c_str() << ", second_1: " << second_1.c_str() << '\n';
+
+  String first_2{"first"};
+  String second_2{"second"};
+
+  std::swap(first_2, second_2);
+  std::cout << "first_2: " << first_2.c_str() << ", second_2: " << second_2.c_str() << '\n';
+}

@@ -1,0 +1,38 @@
+// File: binary-search-array.cpp
+
+#include <array>
+#include <format>
+#include <iostream>
+
+int main() {
+    const std::array dict{1, 1, 2, 3, 5, 8, 13, 21, 34, 55};
+
+    int key{};
+    std::cin >> key;
+
+    int low{0};
+    int high{static_cast<int>(dict.size()) - 1};
+    // size_t (vs. int)
+
+    int index{-1};  // -1: sentinel for "not found" (never a valid index)
+    while (low <= high) {
+        int mid{low + (high - low) / 2};
+
+        if (key > dict.at(mid)) {
+            low = mid + 1;
+        } else if (key < dict.at(mid)) {
+            high = mid - 1;
+        } else {  // key == dict.at(mid)
+            index = mid;
+            break;
+        }
+    }
+
+    if (index == -1) {
+        std::cout << "Not found!\n";
+    } else {
+        std::cout << std::format("The index of {} is {}.\n", key, index);
+    }
+
+    return 0;
+}

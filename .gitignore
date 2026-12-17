@@ -1,0 +1,97 @@
+# Compiled object files and dependency files
+*.o
+*.obj
+*.ko
+*.elf
+*.d
+
+# Executables
+*.exe
+*.exe.manifest
+*.out
+*.app
+*.hex
+
+# Libraries / archives
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Debug symbols
+*.pdb
+*.ilk
+*.map
+*.exp
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Build directories (e.g. 5-loop/build/)
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+lib/
+
+# CMake / Make generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+Makefile
+*.ninja
+.ninja_*
+*.mk
+
+# clangd cache
+.cache/
+
+# LaTeX / pandoc intermediates
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / IDE local files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.log
